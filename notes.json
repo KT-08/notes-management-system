@@ -1,0 +1,39 @@
+[
+  {
+    "id": "1",
+    "title": "Project Brainstorming: The Digital Atelier 2.0",
+    "content": "Expanding the core philosophy of tactile digital workspace. We need to focus on tonal layering instead of borders. Re-examine the spacing scale to ensure luxury and breathing room across all viewports.",
+    "category": "Strategic",
+    "tags": [
+      "Design",
+      "Product"
+    ],
+    "updatedAt": "2026-03-30T05:36:28.359Z"
+  },
+  {
+    "id": "2",
+    "title": "Grocery List",
+    "content": "- Artisan sourdough bread\n- Oat milk (unsweetened)\n- Fresh basil and vine tomatoes",
+    "category": "Personal",
+    "tags": [],
+    "updatedAt": "2026-03-30T05:36:13.567Z"
+  },
+  {
+    "id": "3",
+    "title": "Weekend Plans",
+    "content": "Visit the local gallery for the mid-century furniture exhibition. Grab coffee at the new roastery downtown.",
+    "category": "Personal",
+    "tags": [
+      "Leisure"
+    ],
+    "updatedAt": "2026-03-30T05:36:35.880Z"
+  },
+  {
+    "id": "b37b3dbd-14bb-4700-82d9-5cd140d08ec3",
+    "title": "workshop",
+    "content": "first day",
+    "category": "Strategic",
+    "tags": [],
+    "updatedAt": "2026-03-30T05:35:44.728Z"
+  }
+]
